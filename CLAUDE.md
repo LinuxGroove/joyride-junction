@@ -58,6 +58,10 @@ Run the script check and the tests before every commit. Headless runs reimport a
 - Controller first: every tool works with a pad, and the mouse and keyboard always work too. Buttons that would steal focus from the park (the track builder's pickers) are `FOCUS_NONE`.
 - Player-facing text is plain and short, in the game's words (guests, rides, the park, shops).
 
+## License
+
+GPL-3.0-or-later, switched from MIT on 2026-11-30 before any release. Files carry no per-file header; `LICENSE` covers them. Vendored and third-party code and assets keep their own licenses and notices. Keep `LICENSE`, `CREDITS.md`, the About page and the snap's `license:` in step.
+
 ## Releases
 
 Pushing to `main` builds the snap and publishes it to the `edge` channel; a GitHub release publishes to `candidate`. The **Windows and macOS** workflow (`desktop.yml`) exports both from Linux with the `Windows Desktop` and `macOS` presets: pushes to `main` keep the zips as artifacts for 5 days, and releases get them attached. They aren't signed by Microsoft or Apple, and the release notes tell players how to open them. CI injects the server key from the `GAME_SERVER_KEY` secret, so never commit the real key.

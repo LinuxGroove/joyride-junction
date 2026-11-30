@@ -410,4 +410,4 @@ Godot Engine (godotengine.org), MIT
 Nakama Godot client by Heroic Labs, Apache-2.0
 
 Copyright (c) 2026 The LinuxGroove team
-%s is free software under the MIT license.[/center]"""
+%s is free software under the GNU General Public License, version 3 or later.[/center]"""
